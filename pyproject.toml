@@ -23,7 +23,7 @@ pillow = "12.0.0"
 django-cleanup = "8.1.0"
 psycopg2-binary = "^2.9.10"
 mutagen = "^1.44.0"
-django-stdimage = "6.0.2"
+django-stdimage = {git = "https://github.com/igorkhaylov/django-stdimage.git", rev = "v1.3.0", extras = ["drf"]}
 django-taggit = "^6.1.0"
 django-filter = "^25.1"
 

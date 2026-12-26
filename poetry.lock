@@ -426,23 +426,29 @@ tests = ["coverage[toml]", "mock-django", "model-bakery"]
 
 [[package]]
 name = "django-stdimage"
-version = "6.0.2"
-description = "Django Standarized Image Field"
+version = "6.2.0"
+description = ""
 category = "main"
 optional = false
 python-versions = "*"
-files = [
-    {file = "django-stdimage-6.0.2.tar.gz", hash = "sha256:880ab14828be56b53f711c3afae83c219ddd5d9af00850626736feb48382bf7f"},
-    {file = "django_stdimage-6.0.2-py2.py3-none-any.whl", hash = "sha256:9a73f7da48c48074580e2b032d5bdb7164935dbe4b9dc4fb88a7e112f3d521c8"},
-]
+files = []
+develop = false
 
 [package.dependencies]
-Django = ">=2.2"
-pillow = ">=2.5"
+Django = ">=5.2"
+djangorestframework = {version = ">=3.16", optional = true, markers = "extra == \"drf\""}
+pillow = ">=11.3"
 
 [package.extras]
-progressbar = ["progressbar2 (>=3.0.0)"]
-test = ["pytest", "pytest-cov", "pytest-django"]
+drf = ["djangorestframework (>=3.16)"]
+progressbar = ["progressbar2 (>=4.0)"]
+test = ["pytest (>=8.0)", "pytest-cov (>=6.0)", "pytest-django (>=4.11)"]
+
+[package.source]
+type = "git"
+url = "https://github.com/igorkhaylov/django-stdimage.git"
+reference = "v1.3.0"
+resolved_reference = "d7ac9faffc338d7570825f2c27f23cc65bba66f1"
 
 [[package]]
 name = "django-taggit"
@@ -2009,4 +2015,4 @@ watchdog = ["watchdog (>=2.3)"]
 [metadata]
 lock-version = "2.0"
 python-versions = "^3.10"
-content-hash = "74b36f74718b4cd5eda4b0034a17c9ede64cf993d9afea7cf8ec0c67e6e42825"
+content-hash = "ff2f05cb49ebaef1c0b5dc0eef18a6aa18cb6d2eabdd034c9e2361f50cded480"
