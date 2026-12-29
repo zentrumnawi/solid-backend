@@ -15,7 +15,7 @@ repository = "https://github.com/zentrumnawi/solid-backend"
 
 
 [tool.poetry.dependencies]
-python = "^3.10"
+python = "^3.12"
 django = "^5.0"
 djangorestframework = "3.17.0"
 django-mptt = "0.25.0"
