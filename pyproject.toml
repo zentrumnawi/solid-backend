@@ -16,16 +16,16 @@ repository = "https://github.com/zentrumnawi/solid-backend"
 
 [tool.poetry.dependencies]
 python = "^3.12"
-django = "^5.0"
-djangorestframework = "3.17.0"
+django = "^5.2"
+djangorestframework = "3.18.3"
 django-mptt = "0.25.0"
-pillow = "12.0.0"
-django-cleanup = "8.1.0"
+pillow = "13.0.0"
+django-cleanup = "9.0.0"
 psycopg2-binary = "^2.9.10"
 mutagen = "^1.44.0"
 django-stdimage = {git = "https://github.com/igorkhaylov/django-stdimage.git", rev = "v1.3.0", extras = ["drf"]}
-django-taggit = "^6.1.0"
-django-filter = "^25.1"
+django-taggit = "^7.0.0"
+django-filter = "^26.2"
 
 
 [tool.poetry.dev-dependencies]
